@@ -178,6 +178,9 @@ h3{font-size:22px;line-height:1.25;letter-spacing:-.01em;margin:0;font-weight:60
 .certs{display:grid;gap:0}
 .cert{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
 .cert:first-child{border-top:0;padding-top:0}
+.cert-h{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--teal);padding:22px 0 6px}
+.cert-h:first-child{padding-top:0}
+.cert-h + .cert{border-top:0}
 .cert span:last-child{font:500 11.5px var(--mono);color:var(--faint);text-align:right;white-space:nowrap;padding-top:3px}
 .skills{margin-top:16px;border:1px solid var(--line);border-radius:var(--r);padding:30px;background:var(--card);display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
 .skills .mono{color:var(--faint);display:block;margin-bottom:12px}
